@@ -14,3 +14,18 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+************************************
+
+For your WS Bakers Cake Shop project, we used this technology stack:
+Part	Technology used
+
+Frontend	-  React.js
+Build tool -	Vite
+
+Programming language	-  JavaScript
+UI	- HTML5, CSS3
+API communication - 	Fetch API
+Backend	 - Core PHP (custom PHP API)
+Database - 	MySQL
+Web server / Hosting -	InfinityFree
+API format -	REST-style API with JSON responses
