@@ -14,6 +14,7 @@ return [
     ['GET', '/api/categories',    'categories_public'],
     ['GET', '/api/products',      'products_public'],
     ['GET', '/api/products/{id}', 'products_public_one'],
+    ['GET', '/api/shop-info', 'shop_info_public'],
 
     // admin: categories
     ['GET',    '/api/admin/categories',      'categories_admin_list'],

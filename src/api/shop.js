@@ -13,13 +13,22 @@ export const fetchProduct = (id) => get(`/products/${id}`);
 // Converts a database product into the shape the pages already use
 export function toItem(p) {
   const sale = p.discount_price ? p.discount_price : p.price;
+  const images = Array.isArray(p.images) ? p.images : [];
+
   return {
-    id: p.id, name: p.name, cat: p.category_name, type: p.product_type,
-    price: sale || null,                          // null = "Price on request"
+    id: p.id,
+    name: p.name,
+    cat: p.category_name,
+    type: p.product_type,
+    price: sale || null,
     mrp: p.discount_price ? p.price : null,
-    baseKg: p.base_kg, tag: p.tag, isAvailable: !!p.is_available,
+    baseKg: p.base_kg,
+    tag: p.tag,
+    isAvailable: !!p.is_available,
+    featured: !!p.is_featured,
     description: p.description,
-    images: p.images.map((i) => i.url), img: p.images[0]?.url || "",
+    images: images.map((i) => i.url).filter(Boolean),
+    img: images[0]?.url || "",
   };
 }
 

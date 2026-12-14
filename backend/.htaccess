@@ -1,0 +1,9 @@
+Options -Indexes
+
+# Block access to sensitive files
+<FilesMatch "^(config\.php|routes\.php)$">
+    Require all denied
+</FilesMatch>
+
+# Block access to internal folders
+RedirectMatch 403 ^/(database|tools|core)/

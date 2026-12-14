@@ -23,7 +23,10 @@ export default function Img({ src, alt }) {
       decoding="async"
       className={`fade ${loaded ? "loaded" : ""}`}
       onLoad={() => setLoaded(true)}
-      onError={() => setBad(true)}
+     onError={(e) => {
+  console.log("IMAGE FAILED:", alt, src, e.currentTarget.src);
+  setBad(true);
+}}
     />
   );
 }
