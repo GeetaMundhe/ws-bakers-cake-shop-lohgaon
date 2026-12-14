@@ -23,9 +23,15 @@ Frontend	-  React.js
 Build tool -	Vite
 
 Programming language	-  JavaScript
+
 UI	- HTML5, CSS3
+
 API communication - 	Fetch API
+
 Backend	 - Core PHP (custom PHP API)
+
 Database - 	MySQL
+
 Web server / Hosting -	InfinityFree
+
 API format -	REST-style API with JSON responses
